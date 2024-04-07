@@ -1,0 +1,53 @@
+<b style="color:red;">Please note that this version of the post applies to version 0.5.6!</b>
+
+<h1> En: </h1>
+<h2>Setting bases</h2>
+<b>Settings bases</b> - the type of base that appears in the 
+PyInEx extension that contains settings. For the moment, it is 
+only used as the third parameter of the <i>input.py</i> file function called <i>alwaysInputGo()</i><ref name="wt056">When the latest version was 0.5.6</ref>.
+<h2> The way it is defined in the code </h2>
+<code>
+settingsBase = {
+ parametr1:wartosc1,
+ parametr2, wartosc2,
+ parametr3, wartosc3
+}
+</code>
+<h1> Pl: </h1>
+<h2>Bazy ustawień - Definicja</h2>
+<b>Bazy ustawień</b> - pojawiający się w rozszerzeniu PyInEx typ bazy, który zawiera ustawienia. Na chwilę obecną jest on wykorzystywany tylko jako trzeci parametr funkcji pliku <i>input.py</i> o nazwie <i>alwaysInputGo()</i>.<ref>W momencie kiedy najnowszą wersją była wersja 0.5.6</ref>
+<h2>Sposób defniowania w kodzie</h2>
+<code>
+settingsBase = {
+ parametr1:wartosc1,
+ parametr2, wartosc2,
+ parametr3, wartosc3
+}
+</code>
+<h2> Parametry (Dostępne ustawienia)</h2>
+{|
+|+ Ustawienia
+|-
+!Nazwa ustawienia
+!Działanie
+!Czy da się zdefiniować w parametrach funkcji <i>alwaysInputGo()</i>
+!Wymagane inne ustawienie
+|-
+|<i>textTab</i>
+|Dodaje wcięcie przed wpisywanym tekstem
+|Nie
+|Nie
+|-
+|<i>wheterToRepeat</i>
+|Powtarza nasz tekst w tej formie:  <code>Written 'text' in input [powtórzenie/zadana ilość powtórzeń]</code>
+|Tak
+|Nie
+|-
+|<i>seeLineNumber</i>
+|Pokazuje która to jest linijka tekstu
+|Nie
+|<i>textTab</i>
+|}
+
+<h1> References / Przypisy </h1>
+<references />
