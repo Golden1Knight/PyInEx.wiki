@@ -51,6 +51,7 @@ settingsBase = {
 |Nie
 |<i>textTab</i>
 |Od 0.5.6 do aktualnej
+|-
 |<s><i>numberRepeatValue</i></s><ref>Planowane usunięcie</ref>
 |}
 
