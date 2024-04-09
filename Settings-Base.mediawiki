@@ -8,9 +8,9 @@ only used as the third parameter of the <i>input.py</i> file function called <i>
 <h2> The way it is defined in the code </h2>
 <code>
 settingsBase = {
- parametr1:wartosc1,
- parametr2, wartosc2,
- parametr3, wartosc3
+ parametr1: wartosc1,
+ parametr2: wartosc2,
+ parametr3: wartosc3
 }
 </code>
 <h1> Pl: </h1>
